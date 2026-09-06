@@ -5,6 +5,8 @@ date: "12 May 2026"
 
 ## 2026
 
+- When Does Trimming Help Conformal Prediction? A Retained-Law Diagnostic under Calibration Contamination. [MARS Annual Symposium 2026](https://mher-safaryan.github.io/MARS_Symposium_2026/), Lancaster University, UK. 9-11 Sep.
+
 - Reinforcement Learning for Adaptive MCMC. [MCQMC](https://maths.ed.ac.uk/events/mcqmc-2026), The University of Edinburgh, UK. 8-12 Jun.
 
 - Harnessing the Power of Reinforcement Learning for Adaptive MCMC. [AISTATS](https://virtual.aistats.org/Conferences/2026), Tangier, Morocco. 2-5 May.
