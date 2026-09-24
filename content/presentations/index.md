@@ -1,6 +1,6 @@
 ---
 title: "Presentations"
-date: "12 May 2026"
+date: "24 Sep 2026"
 ---
 
 ## 2026
