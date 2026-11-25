@@ -5,6 +5,13 @@ date: "24 Sep 2026"
 
 ## 2026
 
+- When Does Trimming Help Conformal Prediction? A Retained-Law Diagnostic under Calibration Contamination. [Conference on Neural Information Processing Systems](https://neurips.cc/virtual/2026/loc/paris/poster/148630), Palais des Congrès de Paris, France. 9-13 Dec.
+
+- Harnessing the Power of Reinforcement Learning for Adaptive MCMC. [Ellis Unconference](https://ellisunconference2026.dakini-pco.com/), France. 8 Dec.
+
+- When Does Trimming Help Conformal Prediction? A Retained-Law Diagnostic under Calibration Contamination. [
+NeurIPS Showcase](https://www.ellismcr.org/events/neurips2026), University of Manchester, UK. 27 Nov.
+
 - When Does Trimming Help Conformal Prediction? A Retained-Law Diagnostic under Calibration Contamination. [MARS Annual Symposium 2026](https://mher-safaryan.github.io/MARS_Symposium_2026/), Lancaster University, UK. 9-11 Sep.
 
 - Reinforcement Learning for Adaptive MCMC. [MCQMC](https://maths.ed.ac.uk/events/mcqmc-2026), The University of Edinburgh, UK. 8-12 Jun.
