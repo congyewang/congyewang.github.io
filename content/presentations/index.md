@@ -1,7 +1,11 @@
 ---
 title: "Presentations"
-date: "24 Sep 2026"
+date: "16 Dec 2026"
 ---
+
+## 2027
+
+- When Does Trimming Help Conformal Prediction? A Retained-Law Diagnostic under Calibration Contamination. [Workshop on Uncertainty in Machine Learning](https://sites.google.com/view/wuml2027), University of Manchester, UK. 2-4 Feb.
 
 ## 2026
 

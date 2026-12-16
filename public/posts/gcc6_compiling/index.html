@@ -11,7 +11,7 @@
   class="scroll-smooth"
   data-default-appearance="light"
   data-auto-appearance="true"
-><head>
+><head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#FFFFFF" />
@@ -25,7 +25,7 @@
   
   <script
     type="text/javascript"
-    src="https://congyewang.github.io/js/appearance.min.8a082f81b27f3cb2ee528df0b0bdc39787034cf2cc34d4669fbc9977c929023c.js"
+    src="http://localhost:1313/js/appearance.min.8a082f81b27f3cb2ee528df0b0bdc39787034cf2cc34d4669fbc9977c929023c.js"
     integrity="sha256-iggvgbJ/PLLuUo3wsL3Dl4cDTPLMNNRmn7yZd8kpAjw="
   ></script>
   
@@ -39,7 +39,7 @@
   <link
     type="text/css"
     rel="stylesheet"
-    href="https://congyewang.github.io/css/main.bundle.min.aefc06309abfdc5dbf3d8447b9452efa95d629edda2cd792d0594bc4311bba33.css"
+    href="http://localhost:1313/css/main.bundle.min.aefc06309abfdc5dbf3d8447b9452efa95d629edda2cd792d0594bc4311bba33.css"
     integrity="sha256-rvwGMJq/3F2/PYRHuUUu&#43;pXWKe3aLNeS0FlLxDEbujM="
   />
   
@@ -59,7 +59,7 @@
       defer
       type="text/javascript"
       id="script-bundle"
-      src="https://congyewang.github.io/js/main.bundle.min.262eb3f1955172e5b9527c1b44eac810ff0aab29d1e042952899c863c5c8a6a7.js"
+      src="http://localhost:1313/js/main.bundle.min.262eb3f1955172e5b9527c1b44eac810ff0aab29d1e042952899c863c5c8a6a7.js"
       integrity="sha256-Ji6z8ZVRcuW5UnwbROrIEP8KqynR4EKVKJnIY8XIpqc="
       data-copy="Copy"
       data-copied="Copied"
@@ -129,7 +129,7 @@ g&#43;&#43; --version
   
   
   
-    <link rel="canonical" href="https://congyewang.github.io/posts/gcc6_compiling/" />
+    <link rel="canonical" href="http://localhost:1313/posts/gcc6_compiling/" />
   
   
   
@@ -147,7 +147,7 @@ g&#43;&#43; --version
   
   
   
-  <meta property="og:url" content="https://congyewang.github.io/posts/gcc6_compiling/">
+  <meta property="og:url" content="http://localhost:1313/posts/gcc6_compiling/">
 	<meta property="og:site_name" content="Congye Wang">
 	<meta property="og:title" content="Install GCC 6.3.0 on Ubuntu">
 	<meta property="og:description" content="# Create GCC Storage Directory sudo mkdir /usr/local/gcc # Download the Source Code of GCC6.3.0 cd ~/Downloads wget https://ftp.gnu.org/gnu/gcc/gcc-6.3.0/gcc-6.3.0.tar.gz # Decompression tar -zxf gcc-6.3.0.tar.gz # Download and Compile Dependencies ./contrib/download_prerequisites # Configuring Compilation Options ./configure --prefix=/usr/local/gcc/gcc-6.3.0 --enable-threads=posix --disable-checking --disable-multilib --enable-languages=c,c&#43;&#43; --disable-libsanitizer # Compile the Source Code make # Fix GCC6.3.0 Source Compile Error # error: dereferencing pointer to incomplete type ‘struct ucontext’ (GCC8.1 does not have this error). vim ./x86_64-pc-linux-gnu/libgcc/md-unwind-support.h # Skip to Line 61 and Replace with struct ucontext_t *uc_ = context-&gt;cfa; # Installing sudo make install # View system GCC and G&#43;&#43; locations which gcc # Adding Common Versions to the GCC and G&#43;&#43; Version Managers sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-11 110 sudo update-alternatives --install /usr/bin/g&#43;&#43; g&#43;&#43; /usr/bin/g&#43;&#43;-11 110 # Setting Up a Soft Link for GCC-6.3.0 sudo ln -s /usr/local/gcc/gcc-6.3.0/bin/gcc /usr/bin/gcc-6 sudo ln -s /usr/local/gcc/gcc-6.3.0/bin/g&#43;&#43; /usr/bin/g&#43;&#43;-6 # Add GCC-6.3.0 to Version Manager sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 sudo update-alternatives --install /usr/bin/g&#43;&#43; g&#43;&#43; /usr/bin/g&#43;&#43;-6 60 # Switch the Current GCC Version sudo update-alternatives --config gcc sudo update-alternatives --config g&#43;&#43; # Check the GCC Version of the System gcc --version g&#43;&#43; --version">
@@ -173,7 +173,7 @@ g&#43;&#43; --version
     
     "abstract": "\u003cdiv class=\u0022highlight\u0022\u003e\u003cpre tabindex=\u00220\u0022 style=\u0022color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;\u0022\u003e\u003ccode class=\u0022language-bash\u0022 data-lang=\u0022bash\u0022\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\u003cspan style=\u0022color:#75715e\u0022\u003e# Create GCC Storage Directory\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003esudo mkdir \/usr\/local\/gcc\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\u003cspan style=\u0022color:#75715e\u0022\u003e# Download the Source Code of GCC6.3.0\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003ecd ~\/Downloads\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003ewget https:\/\/ftp.gnu.org\/gnu\/gcc\/gcc-6.3.0\/gcc-6.3.0.tar.gz\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\u003cspan style=\u0022color:#75715e\u0022\u003e# Decompression\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003etar -zxf gcc-6.3.0.tar.gz\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\u003cspan style=\u0022color:#75715e\u0022\u003e# Download and Compile Dependencies\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e.\/contrib\/download_prerequisites\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\u003cspan style=\u0022color:#75715e\u0022\u003e# Configuring Compilation Options\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e.\/configure --prefix\u003cspan style=\u0022color:#f92672\u0022\u003e=\u003c\/span\u003e\/usr\/local\/gcc\/gcc-6.3.0 --enable-threads\u003cspan style=\u0022color:#f92672\u0022\u003e=\u003c\/span\u003eposix --disable-checking --disable-multilib --enable-languages\u003cspan style=\u0022color:#f92672\u0022\u003e=\u003c\/span\u003ec,c\u002b\u002b --disable-libsanitizer\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\u003cspan style=\u0022color:#75715e\u0022\u003e# Compile the Source Code\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003emake\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\u003cspan style=\u0022color:#75715e\u0022\u003e# Fix GCC6.3.0 Source Compile Error\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\u003cspan style=\u0022color:#75715e\u0022\u003e# error: dereferencing pointer to incomplete type ‘struct ucontext’ (GCC8.1 does not have this error).\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003evim .\/x86_64-pc-linux-gnu\/libgcc\/md-unwind-support.h\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\u003cspan style=\u0022color:#75715e\u0022\u003e# Skip to Line 61 and Replace with\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003estruct ucontext_t *uc_ \u003cspan style=\u0022color:#f92672\u0022\u003e=\u003c\/span\u003e context-\u0026gt;cfa;\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\u003cspan style=\u0022color:#75715e\u0022\u003e# Installing\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003esudo make install\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\u003cspan style=\u0022color:#75715e\u0022\u003e# View system GCC and G\u002b\u002b locations\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003ewhich gcc\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\u003cspan style=\u0022color:#75715e\u0022\u003e# Adding Common Versions to the GCC and G\u002b\u002b Version Managers\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003esudo update-alternatives  --install \/usr\/bin\/gcc gcc \/usr\/bin\/gcc-11 \u003cspan style=\u0022color:#ae81ff\u0022\u003e110\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003esudo update-alternatives  --install \/usr\/bin\/g\u002b\u002b g\u002b\u002b \/usr\/bin\/g\u002b\u002b-11 \u003cspan style=\u0022color:#ae81ff\u0022\u003e110\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\u003cspan style=\u0022color:#75715e\u0022\u003e# Setting Up a Soft Link for GCC-6.3.0\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003esudo ln -s \/usr\/local\/gcc\/gcc-6.3.0\/bin\/gcc \/usr\/bin\/gcc-6\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003esudo ln -s \/usr\/local\/gcc\/gcc-6.3.0\/bin\/g\u002b\u002b \/usr\/bin\/g\u002b\u002b-6\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\u003cspan style=\u0022color:#75715e\u0022\u003e# Add GCC-6.3.0 to Version Manager\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003esudo update-alternatives --install \/usr\/bin\/gcc gcc \/usr\/bin\/gcc-6 \u003cspan style=\u0022color:#ae81ff\u0022\u003e60\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003esudo update-alternatives --install \/usr\/bin\/g\u002b\u002b g\u002b\u002b \/usr\/bin\/g\u002b\u002b-6 \u003cspan style=\u0022color:#ae81ff\u0022\u003e60\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\u003cspan style=\u0022color:#75715e\u0022\u003e# Switch the Current GCC Version\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003esudo update-alternatives --config gcc\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003esudo update-alternatives --config g\u002b\u002b\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003e\u003cspan style=\u0022color:#75715e\u0022\u003e# Check the GCC Version of the System\u003c\/span\u003e\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003egcc --version\n\u003c\/span\u003e\u003c\/span\u003e\u003cspan style=\u0022display:flex;\u0022\u003e\u003cspan\u003eg\u002b\u002b --version\n\u003c\/span\u003e\u003c\/span\u003e\u003c\/code\u003e\u003c\/pre\u003e\u003c\/div\u003e",
     "inLanguage": "en",
-    "url" : "https:\/\/congyewang.github.io\/posts\/gcc6_compiling\/",
+    "url" : "http:\/\/localhost:1313\/posts\/gcc6_compiling\/",
     "author" : {
       "@type": "Person",
       "name": "Congye Wang"
@@ -198,13 +198,13 @@ g&#43;&#43; --version
    "itemListElement": [
      {
        "@type": "ListItem",
-       "item": "https://congyewang.github.io/",
+       "item": "http://localhost:1313/",
        "name": "Profile",
        "position": 1
      },
      {
        "@type": "ListItem",
-       "item": "https://congyewang.github.io/posts/",
+       "item": "http://localhost:1313/posts/",
        "name": "Posts",
        "position": 2
      },
@@ -243,11 +243,6 @@ g&#43;&#43; --version
 
   
   
-  
-  
-  
-  
-
 
   
   
@@ -643,12 +638,12 @@ g&#43;&#43; --version
         alt="Congye Wang"
         loading="lazy" decoding="async"
         
-          src="https://congyewang.github.io/img/author_hu_c06f00e04ff2e4dc.jpg" srcset="https://congyewang.github.io/img/author_hu_17d5682c1d7a83aa.jpg 330w,https://congyewang.github.io/img/author_hu_c06f00e04ff2e4dc.jpg 660w
+          src="http://localhost:1313/img/author_hu_c06f00e04ff2e4dc.jpg" srcset="http://localhost:1313/img/author_hu_17d5682c1d7a83aa.jpg 330w,http://localhost:1313/img/author_hu_c06f00e04ff2e4dc.jpg 660w
           
-            ,https://congyewang.github.io/img/author_hu_668a533e274fa9f8.jpg 1024w
+            ,http://localhost:1313/img/author_hu_668a533e274fa9f8.jpg 1024w
           
           
-            ,https://congyewang.github.io/img/author_hu_d78692eca9b6366f.jpg 1320w
+            ,http://localhost:1313/img/author_hu_d78692eca9b6366f.jpg 1320w
           "
           sizes="100vw"
         
@@ -745,7 +740,7 @@ g&#43;&#43; --version
         </span>
         <span>
           
-            <a class="group flex text-right" href="https://congyewang.github.io/posts/pytorch_ppc64le/">
+            <a class="group flex text-right" href="http://localhost:1313/posts/pytorch_ppc64le/">
               <span class="flex flex-col">
                 <span
                   class="mt-[0.1rem] leading-6 group-hover:underline group-hover:decoration-primary-500"
